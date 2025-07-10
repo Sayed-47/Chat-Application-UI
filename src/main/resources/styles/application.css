@@ -1,0 +1,1014 @@
+/* Modern Dark Theme for ChatApp - Dracula Theme Colors */
+
+/* Root color scheme - Dracula Theme */
+.root {
+    -fx-base: #282a36;
+    -fx-background: #282a36;
+    -fx-control-inner-background: #44475a;
+    -fx-control-inner-background-alt: #44475a;
+    -fx-accent: #bd93f9;
+    -fx-default-button: #bd93f9;
+    -fx-focus-color: #bd93f9;
+    -fx-faint-focus-color: #bd93f922;
+    -fx-selection-bar: #bd93f9;
+    -fx-selection-bar-non-focused: #6272a4;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* Main Application Container */
+.main-container {
+    -fx-background-color: #282a36;
+    -fx-fill-width: true;
+    -fx-fill-height: true;
+}
+
+/* Border Pane for responsive layout */
+.border-pane {
+    -fx-background-color: #282a36;
+}
+
+/* Global text colors - Dracula Theme */
+.text {
+    -fx-fill: #f8f8f2;
+}
+
+.label {
+    -fx-text-fill: #f8f8f2;
+}
+
+/* Input fields - Dracula Theme */
+.text-field, .password-field {
+    -fx-background-color: #44475a;
+    -fx-border-color: #6272a4;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #f8f8f2;
+    -fx-font-size: 14px;
+    -fx-padding: 14px 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 4, 0, 0, 2);
+    -fx-pref-height: 45px;
+    -fx-min-width: 200px;
+    -fx-max-width: 500px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #bd93f9;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(189, 147, 249, 0.3), 8, 0, 0, 0);
+}
+
+/* Buttons - Dracula Theme */
+.button {
+    -fx-background-color: #bd93f9;
+    -fx-text-fill: #282a36;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 14px 28px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 4, 0, 0, 2);
+    -fx-pref-height: 45px;
+    -fx-min-width: 120px;
+    -fx-max-width: 400px;
+}
+
+.button:hover {
+    -fx-background-color: #d6acff;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 6, 0, 0, 3);
+}
+
+.button:pressed {
+    -fx-background-color: #a373e8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 2, 0, 0, 1);
+}
+
+.button.secondary {
+    -fx-background-color: #50fa7b;
+    -fx-text-fill: #282a36;
+}
+
+.button.secondary:hover {
+    -fx-background-color: #69ff8a;
+}
+
+/* Register Button Specific Styling */
+.register-button {
+    -fx-background-color: #50fa7b !important;
+    -fx-text-fill: #282a36 !important;
+    -fx-font-weight: bold !important;
+    -fx-font-size: 16px !important;
+    -fx-padding: 16px 32px !important;
+    -fx-border-radius: 8px !important;
+    -fx-background-radius: 8px !important;
+    -fx-cursor: hand !important;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 6, 0, 0, 3) !important;
+    -fx-pref-height: 50px !important;
+    -fx-pref-width: 300px !important;
+    -fx-min-height: 50px !important;
+    -fx-max-height: 50px !important;
+}
+
+.register-button:hover {
+    -fx-background-color: #69ff8a !important;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 8, 0, 0, 4) !important;
+}
+
+.register-button:pressed {
+    -fx-background-color: #3ed965 !important;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 3, 0, 0, 2) !important;
+}
+
+/* Login Button Specific Styling */
+.login-button {
+    -fx-background-color: #bd93f9 !important;
+    -fx-text-fill: #282a36 !important;
+    -fx-font-weight: bold !important;
+    -fx-font-size: 16px !important;
+    -fx-padding: 16px 32px !important;
+    -fx-border-radius: 8px !important;
+    -fx-background-radius: 8px !important;
+    -fx-cursor: hand !important;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 6, 0, 0, 3) !important;
+    -fx-pref-height: 50px !important;
+    -fx-pref-width: 300px !important;
+    -fx-min-height: 50px !important;
+    -fx-max-height: 50px !important;
+}
+
+.login-button:hover {
+    -fx-background-color: #d6acff !important;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 8, 0, 0, 4) !important;
+}
+
+.login-button:pressed {
+    -fx-background-color: #a373e8 !important;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 3, 0, 0, 2) !important;
+}
+
+/* CheckBoxes - Dracula Theme */
+.check-box {
+    -fx-text-fill: #f8f8f2;
+    -fx-font-size: 13px;
+}
+
+.check-box .box {
+    -fx-background-color: #44475a;
+    -fx-border-color: #6272a4;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #bd93f9;
+    -fx-border-color: #bd93f9;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #282a36;
+}
+
+/* Login card specific styling - Dracula Theme */
+.login-card {
+    -fx-background-color: #44475a;
+    -fx-background-radius: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 25, 0, 0, 8);
+    -fx-border-color: #6272a4;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+    -fx-min-width: 500px;
+    -fx-max-width: 700px;
+    -fx-pref-width: 600px;
+}
+
+/* Chat container styles */
+.chat-container {
+    -fx-background-color: #1e1e1e;
+}
+
+.chat-sidebar {
+    -fx-background-color: #252525;
+    -fx-border-color: #404040;
+    -fx-border-width: 0 1px 0 0;
+}
+
+.chat-main {
+    -fx-background-color: #1e1e1e;
+}
+
+.chat-header {
+    -fx-background-color: #2d2d2d;
+    -fx-border-color: #404040;
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 16px;
+}
+
+.message-container {
+    -fx-background-color: transparent;
+    -fx-padding: 8px 0;
+}
+
+.message-bubble {
+    -fx-background-color: #2d2d2d;
+    -fx-background-radius: 16px;
+    -fx-padding: 12px 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 3, 0, 0, 1);
+}
+
+.message-bubble.own {
+    -fx-background-color: #0078d4;
+}
+
+.message-input-area {
+    -fx-background-color: #2d2d2d;
+    -fx-border-color: #404040;
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: 16px;
+}
+
+/* ListView styles */
+.list-view {
+    -fx-background-color: #252525;
+    -fx-border-color: #404040;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 12px 16px;
+    -fx-border-color: transparent transparent #404040 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.list-cell:selected {
+    -fx-background-color: #0078d4;
+    -fx-text-fill: white;
+}
+
+.list-cell:hover {
+    -fx-background-color: #353535;
+}
+
+/* ScrollPane */
+.scroll-pane {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #1e1e1e;
+}
+
+.scroll-bar {
+    -fx-background-color: #2d2d2d;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #2d2d2d;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #404040;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #4a4a4a;
+}
+
+/* Status indicator */
+.status-indicator {
+    -fx-background-color: #10b981;
+    -fx-background-radius: 50%;
+    -fx-min-width: 12px;
+    -fx-min-height: 12px;
+    -fx-max-width: 12px;
+    -fx-max-height: 12px;
+    -fx-border-color: #1e1e1e;
+    -fx-border-width: 2px;
+    -fx-border-radius: 50%;
+}
+
+.status-indicator.offline {
+    -fx-background-color: #6b7280;
+}
+
+.status-indicator.away {
+    -fx-background-color: #f59e0b;
+}
+
+/* User colors for chat */
+.user-color-1 { -fx-text-fill: #ff6b6b; }
+.user-color-2 { -fx-text-fill: #4ecdc4; }
+.user-color-3 { -fx-text-fill: #45b7d1; }
+.user-color-4 { -fx-text-fill: #96ceb4; }
+.user-color-5 { -fx-text-fill: #ffeaa7; }
+.user-color-6 { -fx-text-fill: #dda0dd; }
+.user-color-7 { -fx-text-fill: #98d8c8; }
+.user-color-8 { -fx-text-fill: #f7dc6f; }
+.user-color-9 { -fx-text-fill: #bb8fce; }
+.user-color-10 { -fx-text-fill: #85c1e9; }
+
+/* Special elements - Dracula Theme */
+.title-label {
+    -fx-text-fill: #f8f8f2;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.subtitle-label {
+    -fx-text-fill: #6272a4;
+    -fx-font-size: 14px;
+}
+
+.error-label {
+    -fx-text-fill: #ff5555;
+    -fx-font-size: 13px;
+}
+
+.success-label {
+    -fx-text-fill: #50fa7b;
+    -fx-font-size: 13px;
+}
+
+/* Progress indicators - Dracula Theme */
+.progress-indicator {
+    -fx-accent: #bd93f9;
+}
+
+/* Button Styles Dark Theme */
+.button {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-pref-height: 45;
+    -fx-cursor: hand;
+    -fx-text-fill: #1e1e2e;
+}
+
+.button:hover {
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Login Button */
+.login-button {
+    -fx-background-color: #89b4fa;
+}
+
+.login-button:hover {
+    -fx-background-color: #74c7ec;
+}
+
+/* Register Button */
+.register-button {
+    -fx-background-color: #a6e3a1;
+}
+
+.register-button:hover {
+    -fx-background-color: #94e2d5;
+}
+
+/* Chat Interface */
+.chat-container {
+    -fx-background-color: #1e1e2e;
+}
+
+.text-area {
+    -fx-background-color: #1e1e2e;
+    -fx-text-fill: #cdd6f4;
+    -fx-border-color: transparent;
+}
+
+.text-area .content {
+    -fx-background-color: #1e1e2e;
+}
+
+/* User Message Colors */
+.user-message-1 { -fx-fill: #f38ba8; }  /* Pink */
+.user-message-2 { -fx-fill: #89b4fa; }  /* Blue */
+.user-message-3 { -fx-fill: #a6e3a1; }  /* Green */
+.user-message-4 { -fx-fill: #f9e2af; }  /* Yellow */
+.user-message-5 { -fx-fill: #fab387; }  /* Orange */
+.user-message-6 { -fx-fill: #94e2d5; }  /* Teal */
+.user-message-7 { -fx-fill: #cba6f7; }  /* Purple */
+.user-message-8 { -fx-fill: #eba0ac; }  /* Light Pink */
+
+/* Labels */
+.label {
+    -fx-text-fill: #cdd6f4;
+}
+
+.success-label {
+    -fx-text-fill: #a6e3a1;
+}
+
+.error-label {
+    -fx-text-fill: #f38ba8;
+}
+
+/* CheckBox Dark Theme */
+.check-box {
+    -fx-text-fill: #a6adc8;
+}
+
+.check-box .box {
+    -fx-background-color: #45475a;
+    -fx-border-color: #585b70;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #89b4fa;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #89b4fa;
+    -fx-border-color: #89b4fa;
+}
+
+/* Success Button */
+.button.success {
+    -fx-background-color: #52c41a;
+    -fx-text-fill: white;
+}
+
+.button.success:hover {
+    -fx-background-color: #389e0d;
+}
+
+/* Danger Button */
+.button.danger {
+    -fx-background-color: #ff4757;
+    -fx-text-fill: white;
+}
+
+.button.danger:hover {
+    -fx-background-color: #ff3742;
+}
+
+/* List View Styles */
+.list-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d9d9d9;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8px 12px;
+    -fx-border-color: transparent;
+}
+
+.list-view .list-cell:selected {
+    -fx-background-color: #667eea;
+    -fx-text-fill: white;
+}
+
+.list-view .list-cell:hover {
+    -fx-background-color: #f0f0f0;
+}
+
+/* Scroll Pane */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .corner {
+    -fx-background-color: transparent;
+}
+
+/* Labels */
+.label.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.label.subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #666666;
+}
+
+.label.header {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+/* Chat Specific Styles */
+.chat-message {
+    -fx-padding: 8px;
+    -fx-background-color: #ffffff;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 5, 0, 0, 1);
+}
+
+.chat-message.own {
+    -fx-background-color: #667eea;
+}
+
+.chat-message.own .text {
+    -fx-fill: white;
+}
+
+.system-message {
+    -fx-text-fill: #999999;
+    -fx-font-style: italic;
+    -fx-alignment: center;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e8e8e8;
+    -fx-padding: 20px;
+}
+
+/* Top Bar */
+.top-bar {
+    -fx-background-color: #667eea;
+    -fx-padding: 10px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 2);
+}
+
+/* Card Styles */
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 20, 0, 0, 5);
+    -fx-padding: 30px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { -fx-opacity: 0; }
+    to { -fx-opacity: 1; }
+}
+
+@keyframes slideInLeft {
+    from { -fx-translate-x: -100px; -fx-opacity: 0; }
+    to { -fx-translate-x: 0; -fx-opacity: 1; }
+}
+
+@keyframes slideInRight {
+    from { -fx-translate-x: 100px; -fx-opacity: 0; }
+    to { -fx-translate-x: 0; -fx-opacity: 1; }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+    .sidebar {
+        -fx-pref-width: 200px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .sidebar {
+        -fx-pref-width: 150px;
+    }
+    
+    .button {
+        -fx-font-size: 12px;
+        -fx-padding: 6px 12px;
+    }
+}
+
+/* Chat UI Dark Theme Styles */
+
+/* Main chat layout */
+.main-layout {
+    -fx-background-color: #1a1a1a;
+}
+
+/* Top navigation bar */
+.top-bar {
+    -fx-background-color: #2d3748;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 2);
+}
+
+/* Settings button in top bar */
+.settings-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 50;
+    -fx-padding: 8 12;
+}
+
+.settings-button:hover {
+    -fx-background-color: rgba(255,255,255,0.1);
+}
+
+/* Logout button */
+.logout-button {
+    -fx-background-color: #e53e3e;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 16;
+}
+
+.logout-button:hover {
+    -fx-background-color: #c53030;
+}
+
+/* Left sidebar */
+.sidebar {
+    -fx-background-color: #2d3748;
+    -fx-border-color: #4a5568;
+    -fx-border-width: 0 1 0 0;
+}
+
+/* New room button */
+.new-room-button {
+    -fx-background-color: #38a169;
+    -fx-text-fill: white;
+    -fx-background-radius: 50;
+    -fx-cursor: hand;
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+}
+
+.new-room-button:hover {
+    -fx-background-color: #2f855a;
+}
+
+/* Room list view */
+.room-list-view {
+    -fx-background-color: #2d3748;
+    -fx-border-color: #4a5568;
+    -fx-border-radius: 8;
+}
+
+.room-list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e2e8f0;
+    -fx-padding: 12 16;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #4a5568;
+}
+
+.room-list-view .list-cell:selected {
+    -fx-background-color: #4a5568;
+    -fx-text-fill: white;
+}
+
+.room-list-view .list-cell:hover {
+    -fx-background-color: rgba(74, 85, 104, 0.5);
+}
+
+/* Chat header */
+.chat-header {
+    -fx-background-color: #44475a;
+    -fx-border-color: #6272a4;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* Chat scroll pane */
+.chat-scroll-pane {
+    -fx-background-color: #282a36;
+}
+
+.chat-scroll-pane .viewport {
+    -fx-background-color: #282a36;
+}
+
+/* Chat area */
+.chat-area {
+    -fx-background-color: #282a36;
+}
+
+.chat-scroll-pane .scroll-bar {
+    -fx-background-color: #44475a;
+}
+
+.chat-scroll-pane .scroll-bar .thumb {
+    -fx-background-color: #6272a4;
+    -fx-background-radius: 4;
+}
+
+/* Message input area */
+.message-input-area {
+    -fx-background-color: #44475a;
+    -fx-border-color: #6272a4;
+    -fx-border-width: 1 0 0 0;
+}
+
+/* Message input field */
+.message-input-field {
+    -fx-background-color: #4a5568;
+    -fx-border-color: #718096;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 12 16;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #a0aec0;
+}
+
+.message-input-field:focused {
+    -fx-border-color: #667eea;
+    -fx-background-color: #4a5568;
+}
+
+/* Send button */
+.send-button {
+    -fx-background-color: #667eea;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+}
+
+.send-button:hover {
+    -fx-background-color: #5a6fd8;
+}
+
+/* User list items with status indicators */
+.user-list-item {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e2e8f0;
+    -fx-padding: 8 12;
+}
+
+.user-list-item:hover {
+    -fx-background-color: rgba(74, 85, 104, 0.3);
+}
+
+.user-status-online {
+    -fx-background-color: #38a169;
+    -fx-background-radius: 50;
+    -fx-min-width: 8;
+    -fx-min-height: 8;
+    -fx-max-width: 8;
+    -fx-max-height: 8;
+}
+
+/* Message bubbles for better chat appearance */
+.message-bubble {
+    -fx-background-color: #4a5568;
+    -fx-background-radius: 12;
+    -fx-padding: 12 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 1);
+}
+
+.message-bubble.own-message {
+    -fx-background-color: #667eea;
+}
+
+.message-text {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.message-author {
+    -fx-text-fill: #a0aec0;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.message-timestamp {
+    -fx-text-fill: #718096;
+    -fx-font-size: 10px;
+}
+
+/* Tab Pane Styling - Dracula Theme */
+.tab-pane {
+    -fx-tab-min-width: 140px;
+    -fx-tab-max-width: 200px;
+    -fx-tab-min-height: 50px;
+    -fx-background-color: #282a36;
+    -fx-border-color: transparent;
+}
+
+.tab-pane .tab-header-area {
+    -fx-background-color: #282a36;
+    -fx-border-color: transparent;
+    -fx-padding: 5 10 5 10;
+    -fx-min-height: 50px;
+    -fx-pref-height: 50px;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #282a36;
+    -fx-border-color: transparent;
+    -fx-min-height: 50px;
+    -fx-pref-height: 50px;
+}
+
+.tab-pane .headers-region {
+    -fx-background-color: #282a36;
+    -fx-min-height: 50px;
+    -fx-pref-height: 50px;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #6272a4;
+    -fx-border-color: #44475a;
+    -fx-border-width: 1 1 0 1;
+    -fx-border-radius: 8 8 0 0;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 15 25;
+    -fx-background-insets: 0;
+    -fx-min-width: 140px;
+    -fx-pref-width: 140px;
+    -fx-min-height: 50px;
+    -fx-pref-height: 50px;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #bd93f9;
+    -fx-border-color: #bd93f9;
+    -fx-border-width: 2 2 0 2;
+    -fx-effect: dropshadow(gaussian, rgba(189, 147, 249, 0.3), 4, 0, 0, 0);
+}
+
+.tab-pane .tab:hover {
+    -fx-background-color: #8be9fd;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #f8f8f2;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #282a36;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.tab-pane .tab:hover .tab-label {
+    -fx-text-fill: #282a36;
+    -fx-font-weight: bold;
+}
+
+.tab-pane .tab-content-area {
+    -fx-background-color: #44475a;
+    -fx-border-color: #bd93f9;
+    -fx-border-width: 2 2 2 2;
+    -fx-border-radius: 0 8 8 8;
+    -fx-background-radius: 0 8 8 8;
+    -fx-padding: 20;
+}
+
+/* Responsive Login UI Styles */
+.login-card {
+    -fx-background-color: #44475a;
+    -fx-background-radius: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 25, 0, 0, 8);
+    -fx-border-color: #6272a4;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+    -fx-min-width: 400px;
+    -fx-max-width: 600px;
+    -fx-pref-width: 500px;
+}
+
+/* Register Form Scroll Pane */
+.register-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-fit-to-width: true;
+    -fx-fit-to-height: true;
+    -fx-max-height: 400px;
+    -fx-pref-height: 400px;
+}
+
+.register-scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.register-scroll-pane .scroll-bar:vertical {
+    -fx-background-color: #44475a;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-pref-width: 8px;
+}
+
+.register-scroll-pane .scroll-bar:vertical .track {
+    -fx-background-color: #44475a;
+    -fx-border-color: transparent;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+.register-scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #6272a4;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+.register-scroll-pane .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #bd93f9;
+}
+
+/* Responsive Input Fields */
+.text-field, .password-field {
+    -fx-background-color: #44475a;
+    -fx-border-color: #6272a4;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #f8f8f2;
+    -fx-font-size: 14px;
+    -fx-padding: 14px 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 4, 0, 0, 2);
+    -fx-pref-height: 45px;
+    -fx-min-width: 200px;
+    -fx-max-width: 500px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #bd93f9;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(189, 147, 249, 0.3), 8, 0, 0, 0);
+}
+
+/* Responsive Buttons */
+.button {
+    -fx-background-color: #bd93f9;
+    -fx-text-fill: #282a36;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 14px 28px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 4, 0, 0, 2);
+    -fx-pref-height: 45px;
+    -fx-min-width: 120px;
+    -fx-max-width: 400px;
+}
+
+.button:hover {
+    -fx-background-color: #d6acff;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 6, 0, 0, 3);
+}
+
+.button:pressed {
+    -fx-background-color: #a373e8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 2, 0, 0, 1);
+}
+
+/* Responsive Media Queries */
+@media screen and (max-width: 800px) {
+    .login-card {
+        -fx-min-width: 300px;
+        -fx-max-width: 450px;
+        -fx-pref-width: 350px;
+    }
+    
+    .text-field, .password-field {
+        -fx-font-size: 12px;
+        -fx-padding: 12px 14px;
+        -fx-pref-height: 40px;
+    }
+    
+    .button {
+        -fx-font-size: 12px;
+        -fx-padding: 12px 24px;
+        -fx-pref-height: 40px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .login-card {
+        -fx-min-width: 280px;
+        -fx-max-width: 320px;
+        -fx-pref-width: 300px;
+    }
+    
+    .text-field, .password-field {
+        -fx-font-size: 11px;
+        -fx-padding: 10px 12px;
+        -fx-pref-height: 35px;
+    }
+    
+    .button {
+        -fx-font-size: 11px;
+        -fx-padding: 10px 20px;
+        -fx-pref-height: 35px;
+    }
+}
