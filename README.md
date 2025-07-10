@@ -94,7 +94,7 @@ Key dependencies included in `pom.xml`:
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd "cHAT APPLICATION"
+   cd ChatApp
    ```
 
 2. **Install dependencies**
@@ -106,10 +106,18 @@ Key dependencies included in `pom.xml`:
    ```bash
    mvn exec:java -Dexec.mainClass="com.chatapp.server.ChatServer"
    ```
+   Or use the batch file:
+   ```batch
+   start-server.bat
+   ```
 
 4. **Run the client application**
    ```bash
    mvn javafx:run
+   ```
+   Or use the batch file:
+   ```batch
+   start-client.bat
    ```
 
 ### Alternative Running Methods
@@ -155,26 +163,18 @@ java --module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.fxml
 ## 🌐 Deployment
 
 ### Local Deployment
-1. Run the server on your local machine
-2. Connect multiple clients to localhost:8080
+1. Run the server: `start-server.bat`
+2. Run the client: `start-client.bat`
 3. Test with multiple user accounts
 
-### Digital Ocean Deployment
-1. Create a Digital Ocean droplet with Java 17
-2. Upload the compiled JAR file
+### Production Deployment
+1. Build the project: `mvn clean package`
+2. Deploy the JAR file to your server
 3. Configure firewall to allow port 8080
-4. Run the server with production settings:
+4. Run with production settings:
    ```bash
-   java -jar chat-server.jar --port=8080 --host=0.0.0.0
+   java -jar target/javafx-chat-application-1.0.0.jar
    ```
-
-### Docker Deployment (Optional)
-```dockerfile
-FROM openjdk:17-jdk-slim
-COPY target/javafx-chat-application-1.0.0.jar app.jar
-EXPOSE 8080
-ENTRYPOINT ["java", "-jar", "/app.jar"]
-```
 
 ## 🧪 Testing
 
